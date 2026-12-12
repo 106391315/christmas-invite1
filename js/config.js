@@ -4,6 +4,6 @@
    MY_PHONE:      số điện thoại của anh, ví dụ "0901234567" (để trống = ẩn nút nhắn SMS)
    Lưu ý: access key của Web3Forms được thiết kế để công khai, nên để trong file này là bình thường. */
 window.SITE_CONFIG = {
-  WEB3FORMS_KEY: "",
-  MY_PHONE: ""
+  WEB3FORMS_KEY: "cd180388-4ed8-41b1-b330-1612527b3a89",
+  MY_PHONE: "0769895025"
 };
